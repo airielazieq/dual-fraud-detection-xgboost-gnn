@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Runtime outputs
+*.log
+*.pid
+*.tmp
+*.bak
+xai_gnn.json
+xai_xgb.json
+explanation_subgraph.png
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Editors and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# User/cache directories that may exist in this workspace
+.bash_history
+.bashrc
+.profile
+.pydistutils.cfg
+.wget-hsts
+.cache/
+.codex/
+.config/
+.copilot/
+.dotnet/
+.pip/
+.rpmdb/
+.ssh/
+.vscode-server/
+snap/
+
+# Docker/build artifacts
+.dockerignore.local
+dist/
+build/
+*.egg-info/

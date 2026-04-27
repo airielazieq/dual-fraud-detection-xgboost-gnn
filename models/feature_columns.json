@@ -1,0 +1,15 @@
+[
+  "amount",
+  "amount_to_balance_ratio",
+  "is_new_recipient",
+  "recipient_prior_txn_count",
+  "hour_of_day",
+  "is_weekend",
+  "txn_count_last_1h",
+  "total_amount_last_24h",
+  "avg_txn_amount_30d",
+  "amount_spike_ratio",
+  "is_new_device_fingerprint",
+  "device_os_mismatch",
+  "failed_login_count_24h"
+]

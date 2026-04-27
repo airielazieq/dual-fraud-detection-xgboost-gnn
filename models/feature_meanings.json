@@ -1,0 +1,15 @@
+{
+  "amount": "The transfer amount is RM{rm_value}.",
+  "amount_to_balance_ratio": "The transfer uses {percent_value}% of the wallet balance.",
+  "is_new_recipient": "This is the first transfer to this recipient.",
+  "recipient_prior_txn_count": "The user has transferred to this recipient {int_value} time(s) before.",
+  "hour_of_day": "The transfer happened at {hour_value}.",
+  "is_weekend": "The transfer happened during the weekend.",
+  "txn_count_last_1h": "The user made {int_value} transfer(s) in the last hour.",
+  "total_amount_last_24h": "The user sent RM{rm_value} in the last 24 hours.",
+  "avg_txn_amount_30d": "The user's usual 30-day average transfer amount is RM{rm_value}.",
+  "amount_spike_ratio": "The transfer amount is {value_rounded} times the user's usual transfer amount.",
+  "is_new_device_fingerprint": "The transfer was made from a new or unrecognized device.",
+  "device_os_mismatch": "The transfer was made using an operating system different from the user's usual device.",
+  "failed_login_count_24h": "There were {int_value} failed login attempt(s) in the last 24 hours."
+}
